@@ -1,0 +1,11 @@
+{
+  "name": "swiss-pillar-3a-2026-rules",
+  "version": "1.0.0",
+  "description": "Open-source 2026/2027 Swiss Pillar 3a (Säule 3a) retroactive buyback rules, 26-canton marginal tax curves, and 50-municipality dataset (BVV 3).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://3acalc.ch/",
+  "scripts": {
+    "demo": "node examples/demo.mjs"
+  }
+}
