@@ -4,7 +4,7 @@
 
 Open-source TypeScript tax-savings engine and structured CSV/JSON datasets for **Switzerland's 2026 Pillar 3a retroactive buyback reform (BVV 3)** across all **26 cantons** and **50 major municipalities**.
 
-> **Interactive Web Calculator (DE / FR / EN, no login, no cookies):** [3aCalc.ch](https://3acalc.ch/) · [Live Open Data Portal](https://3acalc.ch/daten/)
+> **Interactive Web Calculator (DE / FR / EN, no login, no broker forms):** [3aCalc.ch](https://3acalc.ch/en/) · [Live Open Data Portal](https://3acalc.ch/daten/)
 
 ---
 
@@ -62,7 +62,7 @@ npm run demo
 
 Multiplying `CHF 14'516` by a single point marginal tax rate slightly overestimates tax savings because a CHF 14.5k deduction shifts taxable income downward along the cantonal tax curve. [`calculateDeductionSavings()`](src/taxEngine.ts) integrates the cantonal marginal tax curve across **6 equal slices** from `taxableIncome` down to `taxableIncome - deductionAmount`, then subtracts estimated capital withdrawal tax (`Kapitalleistungssteuer`) to estimate net lifetime tax advantage.
 
-Try interactive scenarios—including staggered withdrawal (`gestaffelter Bezug`) comparisons and municipality-level adjustments—at **[https://3acalc.ch/](https://3acalc.ch/)**.
+Try interactive scenarios—including BVV 3 single-payment forfeiture checks, canton-move timing comparisons, municipality-level Steuerfuss adjustments, and Pillar 3a vs. ETF simulations—at **[https://3acalc.ch/en/](https://3acalc.ch/en/)**.
 
 ---
 
